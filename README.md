@@ -11,6 +11,8 @@ It connects your WHOOP data to Claude, ChatGPT, and any MCP client. You ask in p
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![MCP](https://img.shields.io/badge/protocol-MCP-8A2BE2)](https://modelcontextprotocol.io)
 [![Glama](https://glama.ai/mcp/servers/rajdeepmondaldotcom/whoop-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/rajdeepmondaldotcom/whoop-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rajdeepmondaldotcom-whoop-mcp-server-ba85957d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rajdeepmondaldotcom-whoop-mcp-server-ba85957d)
+
 
 ```text
 You: should I train hard today?
